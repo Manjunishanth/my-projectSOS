@@ -1,0 +1,9 @@
+# Step 3: Create requirements.txt
+echo "Flask==2.3.2
+Flask-CORS==4.0.0" > requirements.txt
+
+# Step 4: Install and run
+pip install -r requirements.txt
+python server.py
+
+# Server will run at http://localhost:5000
